@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title> 
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:white;
+        }
+
+        .container{
+            width:650px;
+            margin:40px auto;
+            background:peru;
+            padding:20px;
+            color:white;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        table{
+            width:100%;
+        }
+
+        td{
+            padding:8px;
+            color:black;
+        }
+
+        input,select{
+            width:130px;
+        }
+
+        .btn{
+            text-align:center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Application Form</h2>
+
+<form>
+
+<table>
+
+<tr>
+<td>First Name:</td>
+<td><input type="text"></td>
+
+<td>Last Name:</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Date of Birth:</td>
+<td><input type="date"></td>
+
+<td>Age:</td>
+<td><input type="number" style="width:50px;"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td>
+<select>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</td>
+
+<td>Email Address:</td>
+<td><input type="email" placeholder="Enter email Address"></td>
+</tr>
+
+<tr>
+<td colspan="4">
+Positions Available:
+<input type="radio" name="pos"> Junior Developer
+<input type="radio" name="pos"> Mid-Level Developer
+<input type="radio" name="pos"> Senior Developer
+</td>
+</tr>
+
+<tr>
+<td colspan="4">
+Programming Languages:
+<input type="checkbox"> Java
+<input type="checkbox"> JavaScript
+<input type="checkbox"> Python
+<input type="checkbox"> C++
+</td>
+</tr>
+
+<tr>
+<td>Password:</td>
+<td><input type="password"></td>
+
+<td>Confirm Password:</td>
+<td><input type="password"></td>
+</tr>
+
+<tr>
+<td colspan="4" class="btn">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</td>
+</tr>
+
+</table>
+
+</form>
+</div>
+
+</body>
+</html>
